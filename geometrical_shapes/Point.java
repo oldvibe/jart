@@ -20,6 +20,14 @@ public class Point implements Drawable {
         return new Point(x, y);
     }
 
+    public int getX() {
+        return x;
+    }
+
+    public int getY() {
+        return y;
+    }
+
     public void draw(Displayable displayable) {
         displayable.display(x, y, this.getColor());
     }
