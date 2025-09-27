@@ -10,7 +10,7 @@ public class Main {
         // triangle.draw(image);
 
         for (int i = 0; i < 50; i++) {
-            Point circle = Point.random(image.getWidth(), image.getHeight());
+            Line circle = Line.random(image.getWidth(), image.getHeight());
             circle.draw(image);
         }
         image.save("image.png");
