@@ -23,11 +23,15 @@ public class Point implements Drawable {
 
 
     public void draw(Displayable displayable) {
-        displayable.display(x, y, this.getColor());
+        displayable.display(x, y, getColor());
+    }
+
+    public void draw(Displayable displayable, Color color) {
+        displayable.display(x, y, color);
     }
 
     public Color getColor() {
-        return Color.RED;
+        return new Color((float) Math.random(), (float) (Math.random()), (float) (Math.random()));
     }
     public int getX(){
         return x;

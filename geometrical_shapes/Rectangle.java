@@ -17,14 +17,24 @@ public class Rectangle implements Drawable {
     }
 
     public void draw(Displayable displayable) {
-        new Line(a,b).draw(displayable);
-        new Line(b,c).draw(displayable);
-        new Line(c,d).draw(displayable);
-        new Line(d,a).draw(displayable);
+        Color color = getColor();
+     
+        new Line(a, b).draw(displayable, color);
+        new Line(b, c).draw(displayable, color);
+        new Line(c, d).draw(displayable, color);
+        new Line(d, a).draw(displayable, color);
+
+    }
+    public void draw(Displayable displayable, Color color) {     
+        new Line(a, b).draw(displayable, color);
+        new Line(b, c).draw(displayable, color);
+        new Line(c, d).draw(displayable, color);
+        new Line(d, a).draw(displayable, color);
+
     }
 
     public Color getColor() {
-        return Color.blue;
+        return new Color((float) (Math.random()), (float) (Math.random()), (float) (Math.random()));
     }
 
 }

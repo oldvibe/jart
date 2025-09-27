@@ -21,6 +21,7 @@ public class Image  implements Displayable {
     }
 
     public void display(int x, int y, Color color) {
+
         if (x >= 0  &&  x <= width && y >= 0  &&  y <= height) {
             image.setRGB(x, y, color.getRGB());
         }
@@ -39,15 +40,8 @@ public class Image  implements Displayable {
         return this.width;
     }
 
-    // public void setWidth(int width) {
-    //     this.width = width;
-    // }
-
     public int getHeight() {
         return this.height;
     }
 
-    // public  void setHeight(int height) {
-    //     this.height = height;
-    // }
 }
