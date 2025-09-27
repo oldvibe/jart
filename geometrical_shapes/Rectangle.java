@@ -1,3 +1,4 @@
+package geometrical_shapes;
 public class Rectangle {
 
     public Point a;

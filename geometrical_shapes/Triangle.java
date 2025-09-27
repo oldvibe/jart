@@ -1,3 +1,4 @@
+package geometrical_shapes;
 public class Triangle {
 
     public Point a;
