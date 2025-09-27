@@ -27,4 +27,10 @@ public class Point implements Drawable {
     public Color getColor() {
         return Color.RED;
     }
+    public int getX(){
+        return x;
+    }
+       public int getY(){
+        return y;
+    }
 }
