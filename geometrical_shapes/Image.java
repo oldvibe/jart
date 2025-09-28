@@ -25,9 +25,9 @@ public class Image  implements Displayable {
             image.setRGB(x, y, color.getRGB());
         }
     }
-    public void save(String string) {
+    public void save(String fileName) {
         try {
-            File file = new File("fri_jamal.png");
+            File file = new File(fileName);
             ImageIO.write(image, "PNG", file);
         } catch (IOException e) {
             System.out.println("err ===>  " + e);
