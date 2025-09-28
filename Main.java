@@ -6,9 +6,9 @@ import geometrical_shapes.*;
 public class Main {
     public static void main(String[] args) {
         Image image = new Image(1000, 1000);
-        Rectangle rectangle = new Rectangle(new Point(50, 50), new Point(300, 200));
+        Rectangle rectangle = new Rectangle(new Point(50, 50), new Point(150, 300));
         rectangle.draw(image);
-        Triangle triangle = new Triangle(new Point(100, 100), new Point(500, 500), new Point(100, 500));
+        Triangle triangle = new Triangle(new Point(500, 600), new Point(200, 700), new Point(800, 900));
         triangle.draw(image, Color.WHITE);
 
         for (int i = 0; i < 50; i++) {
