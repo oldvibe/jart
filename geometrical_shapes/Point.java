@@ -39,4 +39,10 @@ public class Point implements Drawable {
        public int getY(){
         return y;
     }
+
+    public double distance(Point p2) {
+        int dx = p2.getX() - this.getX();
+        int dy = p2.getY() - this.getY();
+        return Math.sqrt((Math.pow(dx, 2)) + Math.pow(dy, 2));
+    }
 }

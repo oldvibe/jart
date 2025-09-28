@@ -11,10 +11,10 @@ public class Main {
         Triangle triangle = new Triangle(new Point(100, 100), new Point(500, 500), new Point(100, 500));
         triangle.draw(image, Color.WHITE);
 
-        // for (int i = 0; i < 50; i++) {
-        //     Line circle = Line.random(image.getWidth(), image.getHeight());
-        //     circle.draw(image);
-        // }
+        for (int i = 0; i < 50; i++) {
+            Circle circle = Circle.random(image.getWidth(), image.getHeight());
+            circle.draw(image);
+        }
         image.save("image.png");
     }
 }
