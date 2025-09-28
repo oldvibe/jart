@@ -3,11 +3,10 @@ package geometrical_shapes;
 import java.awt.Color;
 
 public class Rectangle implements Drawable {
-
-    public Point a;
-    public Point b;
-    public Point c;
-    public Point d;
+    private Point a;
+    private Point b;
+    private Point c;
+    private Point d;
 
     public Rectangle(Point p1, Point p2) {
         this.a = p1;

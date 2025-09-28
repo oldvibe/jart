@@ -10,7 +10,6 @@ public class Point implements Drawable {
     public Point(int x, int y) {
         this.x = x;
         this.y = y;
-        
     }
 
     public static Point random(int width, int height) {
@@ -19,8 +18,6 @@ public class Point implements Drawable {
 
         return new Point(x, y);
     }
-
-
 
     public void draw(Displayable displayable) {
         displayable.display(x, y, getColor());

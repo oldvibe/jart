@@ -7,12 +7,9 @@ import java.io.IOException;
 import javax.imageio.ImageIO;
 
 public class Image  implements Displayable {
-
     private BufferedImage image;
     private int width;
     private int height;
-
-
 
     public Image(int width, int height) {
         this.width = width;
@@ -30,8 +27,7 @@ public class Image  implements Displayable {
             File file = new File(fileName);
             ImageIO.write(image, "PNG", file);
         } catch (IOException e) {
-            System.out.println("err ===>  " + e);
-            return ;
+            System.out.println("Err: " + e);
         }
     }
 
